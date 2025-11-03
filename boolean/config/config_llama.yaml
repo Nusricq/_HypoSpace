@@ -1,0 +1,17 @@
+llm:
+  type: openrouter
+  models:
+    openrouter: "meta-llama/llama-3.3-70b-instruct"
+    openai: Null
+    anthropic: Null
+  api_keys:
+    openrouter: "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"
+    openai: ""
+    anthropic: ""
+  temperature: 0.7
+
+benchmark:
+  checkpoint: "checkpoints"
+  verbose: true
+  output_pattern: "results/{dataset_name}_{model}.json"
+

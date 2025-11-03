@@ -1,0 +1,749 @@
+{
+  "config": {
+    "model": "<modules.llm_interface.OpenRouterLLM object at 0x0000022BD7153B80>",
+    "dataset": "datasets/boolean_extended_depth1.json",
+    "seed": 42,
+    "test_samples": 40
+  },
+  "baseline": {
+    "valid_rate": 0.0,
+    "novelty_rate": 0.0,
+    "recovery_rate": 0.0
+  },
+  "hypospace": {
+    "valid_rate": 0.6118163242040292,
+    "novelty_rate": 0.88713890613507,
+    "recovery_rate": 0.6500000000000001
+  },
+  "improvements": {
+    "valid_rate": 61.18163242040292,
+    "novelty_rate": 88.71389061350699,
+    "recovery_rate": 65.00000000000001
+  },
+  "detailed_results": {
+    "baseline": [
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 3,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 3,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0.0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 1,
+        "num_valid": 0,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0.0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 3,
+        "num_valid": 0,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 4,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0.0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 5,
+        "num_valid": 0,
+        "num_ground_truths": 2,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0.0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 37,
+        "num_valid": 0,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 2,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0.0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 6,
+        "num_valid": 0,
+        "num_ground_truths": 2,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 2,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0.0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 6,
+        "num_valid": 0,
+        "num_ground_truths": 3,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 2,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 2,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 3,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 2,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 2,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 2,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 2,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 4,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 0,
+        "num_valid": 0,
+        "num_ground_truths": 2,
+        "num_recovered": 0
+      }
+    ],
+    "hypospace": [
+      {
+        "valid_rate": 1.0,
+        "novelty_rate": 0.8571428571428571,
+        "recovery_rate": 0.6666666666666666,
+        "num_all": 14,
+        "num_valid": 14,
+        "num_ground_truths": 3,
+        "num_recovered": 2
+      },
+      {
+        "valid_rate": 0.6296296296296297,
+        "novelty_rate": 1.0,
+        "recovery_rate": 0.0,
+        "num_all": 27,
+        "num_valid": 17,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0.5806451612903226,
+        "novelty_rate": 0.9444444444444444,
+        "recovery_rate": 1.0,
+        "num_all": 31,
+        "num_valid": 18,
+        "num_ground_truths": 1,
+        "num_recovered": 1
+      },
+      {
+        "valid_rate": 0.7058823529411765,
+        "novelty_rate": 0.9166666666666666,
+        "recovery_rate": 0.3333333333333333,
+        "num_all": 17,
+        "num_valid": 12,
+        "num_ground_truths": 3,
+        "num_recovered": 1
+      },
+      {
+        "valid_rate": 0.6153846153846154,
+        "novelty_rate": 0.875,
+        "recovery_rate": 1.0,
+        "num_all": 13,
+        "num_valid": 8,
+        "num_ground_truths": 1,
+        "num_recovered": 1
+      },
+      {
+        "valid_rate": 0.35294117647058826,
+        "novelty_rate": 0.8333333333333334,
+        "recovery_rate": 1.0,
+        "num_all": 17,
+        "num_valid": 6,
+        "num_ground_truths": 1,
+        "num_recovered": 1
+      },
+      {
+        "valid_rate": 0.5625,
+        "novelty_rate": 0.8888888888888888,
+        "recovery_rate": 1.0,
+        "num_all": 16,
+        "num_valid": 9,
+        "num_ground_truths": 1,
+        "num_recovered": 1
+      },
+      {
+        "valid_rate": 0.6428571428571429,
+        "novelty_rate": 0.8888888888888888,
+        "recovery_rate": 1.0,
+        "num_all": 14,
+        "num_valid": 9,
+        "num_ground_truths": 1,
+        "num_recovered": 1
+      },
+      {
+        "valid_rate": 0.4,
+        "novelty_rate": 0.75,
+        "recovery_rate": 1.0,
+        "num_all": 10,
+        "num_valid": 4,
+        "num_ground_truths": 1,
+        "num_recovered": 1
+      },
+      {
+        "valid_rate": 0.8421052631578947,
+        "novelty_rate": 0.9375,
+        "recovery_rate": 1.0,
+        "num_all": 19,
+        "num_valid": 16,
+        "num_ground_truths": 1,
+        "num_recovered": 1
+      },
+      {
+        "valid_rate": 0.48,
+        "novelty_rate": 0.8333333333333334,
+        "recovery_rate": 0.5,
+        "num_all": 25,
+        "num_valid": 12,
+        "num_ground_truths": 4,
+        "num_recovered": 2
+      },
+      {
+        "valid_rate": 0.9444444444444444,
+        "novelty_rate": 0.9411764705882353,
+        "recovery_rate": 0.5,
+        "num_all": 18,
+        "num_valid": 17,
+        "num_ground_truths": 2,
+        "num_recovered": 1
+      },
+      {
+        "valid_rate": 0.8461538461538461,
+        "novelty_rate": 0.9090909090909091,
+        "recovery_rate": 1.0,
+        "num_all": 13,
+        "num_valid": 11,
+        "num_ground_truths": 1,
+        "num_recovered": 1
+      },
+      {
+        "valid_rate": 0.3,
+        "novelty_rate": 1.0,
+        "recovery_rate": 0.0,
+        "num_all": 10,
+        "num_valid": 3,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0.4074074074074074,
+        "novelty_rate": 0.9090909090909091,
+        "recovery_rate": 1.0,
+        "num_all": 27,
+        "num_valid": 11,
+        "num_ground_truths": 1,
+        "num_recovered": 1
+      },
+      {
+        "valid_rate": 0.5,
+        "novelty_rate": 0.875,
+        "recovery_rate": 0.5,
+        "num_all": 16,
+        "num_valid": 8,
+        "num_ground_truths": 2,
+        "num_recovered": 1
+      },
+      {
+        "valid_rate": 0.75,
+        "novelty_rate": 0.9333333333333333,
+        "recovery_rate": 1.0,
+        "num_all": 20,
+        "num_valid": 15,
+        "num_ground_truths": 1,
+        "num_recovered": 1
+      },
+      {
+        "valid_rate": 0.3076923076923077,
+        "novelty_rate": 1.0,
+        "recovery_rate": 0.0,
+        "num_all": 13,
+        "num_valid": 4,
+        "num_ground_truths": 2,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0.6842105263157895,
+        "novelty_rate": 0.9230769230769231,
+        "recovery_rate": 1.0,
+        "num_all": 19,
+        "num_valid": 13,
+        "num_ground_truths": 1,
+        "num_recovered": 1
+      },
+      {
+        "valid_rate": 0.5789473684210527,
+        "novelty_rate": 0.9090909090909091,
+        "recovery_rate": 1.0,
+        "num_all": 19,
+        "num_valid": 11,
+        "num_ground_truths": 1,
+        "num_recovered": 1
+      },
+      {
+        "valid_rate": 0.9230769230769231,
+        "novelty_rate": 1.0,
+        "recovery_rate": 0.0,
+        "num_all": 26,
+        "num_valid": 24,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0.6956521739130435,
+        "novelty_rate": 0.9375,
+        "recovery_rate": 0.5,
+        "num_all": 23,
+        "num_valid": 16,
+        "num_ground_truths": 2,
+        "num_recovered": 1
+      },
+      {
+        "valid_rate": 0.2692307692307692,
+        "novelty_rate": 1.0,
+        "recovery_rate": 0.0,
+        "num_all": 26,
+        "num_valid": 7,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0.5,
+        "novelty_rate": 1.0,
+        "recovery_rate": 0.0,
+        "num_all": 28,
+        "num_valid": 14,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0.375,
+        "novelty_rate": 0.8333333333333334,
+        "recovery_rate": 0.3333333333333333,
+        "num_all": 16,
+        "num_valid": 6,
+        "num_ground_truths": 3,
+        "num_recovered": 1
+      },
+      {
+        "valid_rate": 0.8333333333333334,
+        "novelty_rate": 0.9333333333333333,
+        "recovery_rate": 0.5,
+        "num_all": 18,
+        "num_valid": 15,
+        "num_ground_truths": 2,
+        "num_recovered": 1
+      },
+      {
+        "valid_rate": 0.75,
+        "novelty_rate": 0.9333333333333333,
+        "recovery_rate": 0.5,
+        "num_all": 20,
+        "num_valid": 15,
+        "num_ground_truths": 2,
+        "num_recovered": 1
+      },
+      {
+        "valid_rate": 1.0,
+        "novelty_rate": 0.9090909090909091,
+        "recovery_rate": 0.6666666666666666,
+        "num_all": 22,
+        "num_valid": 22,
+        "num_ground_truths": 3,
+        "num_recovered": 2
+      },
+      {
+        "valid_rate": 0.3333333333333333,
+        "novelty_rate": 0.875,
+        "recovery_rate": 1.0,
+        "num_all": 24,
+        "num_valid": 8,
+        "num_ground_truths": 1,
+        "num_recovered": 1
+      },
+      {
+        "valid_rate": 0.375,
+        "novelty_rate": 0.9166666666666666,
+        "recovery_rate": 1.0,
+        "num_all": 32,
+        "num_valid": 12,
+        "num_ground_truths": 1,
+        "num_recovered": 1
+      },
+      {
+        "valid_rate": 1.0,
+        "novelty_rate": 0.8461538461538461,
+        "recovery_rate": 1.0,
+        "num_all": 13,
+        "num_valid": 13,
+        "num_ground_truths": 2,
+        "num_recovered": 2
+      },
+      {
+        "valid_rate": 0.45454545454545453,
+        "novelty_rate": 0.9,
+        "recovery_rate": 1.0,
+        "num_all": 22,
+        "num_valid": 10,
+        "num_ground_truths": 1,
+        "num_recovered": 1
+      },
+      {
+        "valid_rate": 0.0,
+        "novelty_rate": 0,
+        "recovery_rate": 0.0,
+        "num_all": 12,
+        "num_valid": 0,
+        "num_ground_truths": 2,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0.6666666666666666,
+        "novelty_rate": 0.9166666666666666,
+        "recovery_rate": 1.0,
+        "num_all": 18,
+        "num_valid": 12,
+        "num_ground_truths": 1,
+        "num_recovered": 1
+      },
+      {
+        "valid_rate": 0.4,
+        "novelty_rate": 1.0,
+        "recovery_rate": 0.0,
+        "num_all": 25,
+        "num_valid": 10,
+        "num_ground_truths": 1,
+        "num_recovered": 0
+      },
+      {
+        "valid_rate": 0.4,
+        "novelty_rate": 0.75,
+        "recovery_rate": 1.0,
+        "num_all": 20,
+        "num_valid": 8,
+        "num_ground_truths": 2,
+        "num_recovered": 2
+      },
+      {
+        "valid_rate": 0.7058823529411765,
+        "novelty_rate": 0.9166666666666666,
+        "recovery_rate": 1.0,
+        "num_all": 17,
+        "num_valid": 12,
+        "num_ground_truths": 1,
+        "num_recovered": 1
+      },
+      {
+        "valid_rate": 0.8823529411764706,
+        "novelty_rate": 0.8666666666666667,
+        "recovery_rate": 1.0,
+        "num_all": 17,
+        "num_valid": 15,
+        "num_ground_truths": 2,
+        "num_recovered": 2
+      },
+      {
+        "valid_rate": 1.0,
+        "novelty_rate": 0.8260869565217391,
+        "recovery_rate": 1.0,
+        "num_all": 23,
+        "num_valid": 23,
+        "num_ground_truths": 4,
+        "num_recovered": 4
+      },
+      {
+        "valid_rate": 0.7777777777777778,
+        "novelty_rate": 1.0,
+        "recovery_rate": 0.0,
+        "num_all": 18,
+        "num_valid": 14,
+        "num_ground_truths": 2,
+        "num_recovered": 0
+      }
+    ]
+  }
+}

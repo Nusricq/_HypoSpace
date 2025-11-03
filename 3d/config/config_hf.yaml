@@ -1,0 +1,22 @@
+llm:
+  type: huggingface
+  models:
+    openrouter: Null
+    openai: Null
+    anthropic: Null
+    huggingface: "meta-llama/Llama-3.2-1B"
+    local_finetuned: Null
+  adapter: ""
+  api_keys:
+    openrouter: ""
+    openai: ""
+    anthropic: ""
+    huggingface: "YOUR_TOKEN"
+    local_finetuned: ""
+  temperature: 0.7
+
+benchmark:
+  checkpoint: "checkpoints"
+  verbose: true
+  output_pattern: "results/{dataset_name}_{model}.json"
+

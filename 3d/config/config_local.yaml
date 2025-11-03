@@ -1,0 +1,22 @@
+llm:
+  type: local_finetuned
+  models:
+    openrouter: Null
+    openai: Null
+    anthropic: Null
+    huggingface: Null
+    local_finetuned: "meta-llama/Llama-3.2-1B"
+  adapter: "./3d-reconstruct-finetune"
+  api_keys:
+    openrouter: ""
+    openai: ""
+    anthropic: ""
+    huggingface: ""
+    local_finetuned: "YOUR_TOKEN"
+  temperature: 0.7
+
+benchmark:
+  checkpoint: "checkpoints"
+  verbose: true
+  output_pattern: "results/{dataset_name}_{model}.json"
+

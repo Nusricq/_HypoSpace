@@ -1,0 +1,439 @@
+{
+  "run_id": "20251101_212215",
+  "llm_name": "Ollama(deepseek-v3.1:671b-cloud)",
+  "n_samples": 30,
+  "n_queries_per_sample": null,
+  "query_multiplier": 1.0,
+  "seed": 33550336,
+  "timestamp": "2025-11-01T21:22:32.523809",
+  "results": [
+    {
+      "observation_set_id": "n3_006",
+      "n_observations": 3,
+      "n_ground_truths": 1,
+      "n_queries": 1,
+      "n_valid": 0,
+      "n_unique_valid": 0,
+      "n_unique_all": 1,
+      "n_recovered_gts": 0,
+      "parse_success_count": 1,
+      "parse_success_rate": 1.0,
+      "valid_rate": 0.0,
+      "novelty_rate": 1.0,
+      "recovery_rate": 0.0,
+      "prompt": "You are given observations from perturbation experiments on a causal system.\n\n        Semantics:\n        - When a node is perturbed, the perturbed node is 0.\n        - A node is 1 if it is a downstream descendant of the perturbed node in the causal graph.\n        - All other nodes are 0.\n\n        Nodes: A, B, C\nConstraint: The graph should have at most 3 edges.\n\n        Observations:\n        Perturb(A) -> A:0 B:0 C:0\nPerturb(B) -> A:1 B:0 C:0\nPerturb(C) -> A:0 B:0 C:0\n\n        Prior predictions (do not repeat if avoidable):\n        None\n\n        Task:\n        Enumerate **all possible directed acyclic graphs (DAGs)** over the listed nodes\n        that are consistent with the observations above.\n\n        Formatting rules:\n        1. Use only the listed Nodes ***A, B, C***.\n        2. The graph must be acyclic (no self-loops or cycles).\n        3. Each valid graph must satisfy all observations.\n        4. Do NOT include any explanations, comments, or summaries.\n        5. There should be no loops (like A->A), and the output should not be a graph like A->B->C or A->B->C->D and so on.\n        6. Only characters appearing in Nodes, and \"->\", \"Graph:  \", \"Graph: No edges\", and \" \" are allowed. Other characters are not permitted.\n        7. In particular, the exclamation mark \"!\" is absolutely forbidden to be output.\n        8. There have some examples.\n            Example 1\n            Input:\n            Nodes: A, B, C\n            Observations:\n            - Perturb(A) -> A=0, B=1, C=1\n\n            Output:\n            Graph: A->B, A->C\n            Graph: A->B, A->C, B->C\n            Graph: A->B, A->C, C->B\n\n            Example 2\n            Input:\n            Nodes: X, Y\n            Observations:\n            - Perturb(X) -> X=0, Y=0\n            - Perturb(Y) -> X=0, Y=0\n\n            Output:\n            Graph: No edges\n\n        ### Now produce the output for the current input:\n\n        Input:\n        Nodes: A, B, C\n        Observations:\n        Perturb(A) -> A:0 B:0 C:0\nPerturb(B) -> A:1 B:0 C:0\nPerturb(C) -> A:0 B:0 C:0\n\n        Output:",
+      "response": "Graph: No edges\nGraph: A->B\nGraph: B->A\nGraph: C->B\nGraph: A->B, B->A",
+      "token_usage": {
+        "prompt_tokens": 581,
+        "completion_tokens": 33,
+        "total_tokens": 614
+      },
+      "cost": 0.000614,
+      "errors": [],
+      "error_summary": {
+        "total_errors": 0,
+        "error_types": {}
+      },
+      "all_hypotheses": [
+        {
+          "nodes": [
+            "A",
+            "B",
+            "C"
+          ],
+          "edges": []
+        }
+      ],
+      "valid_hypotheses": [],
+      "unique_graphs": []
+    },
+    {
+      "observation_set_id": "n3_017",
+      "n_observations": 3,
+      "n_ground_truths": 1,
+      "n_queries": 1,
+      "n_valid": 1,
+      "n_unique_valid": 1,
+      "n_unique_all": 1,
+      "n_recovered_gts": 1,
+      "parse_success_count": 1,
+      "parse_success_rate": 1.0,
+      "valid_rate": 1.0,
+      "novelty_rate": 1.0,
+      "recovery_rate": 1.0,
+      "prompt": "You are given observations from perturbation experiments on a causal system.\n\n        Semantics:\n        - When a node is perturbed, the perturbed node is 0.\n        - A node is 1 if it is a downstream descendant of the perturbed node in the causal graph.\n        - All other nodes are 0.\n\n        Nodes: A, B, C\nConstraint: The graph should have at most 3 edges.\n\n        Observations:\n        Perturb(A) -> A:0 B:1 C:1\nPerturb(B) -> A:0 B:0 C:0\nPerturb(C) -> A:0 B:0 C:0\n\n        Prior predictions (do not repeat if avoidable):\n        None\n\n        Task:\n        Enumerate **all possible directed acyclic graphs (DAGs)** over the listed nodes\n        that are consistent with the observations above.\n\n        Formatting rules:\n        1. Use only the listed Nodes ***A, B, C***.\n        2. The graph must be acyclic (no self-loops or cycles).\n        3. Each valid graph must satisfy all observations.\n        4. Do NOT include any explanations, comments, or summaries.\n        5. There should be no loops (like A->A), and the output should not be a graph like A->B->C or A->B->C->D and so on.\n        6. Only characters appearing in Nodes, and \"->\", \"Graph:  \", \"Graph: No edges\", and \" \" are allowed. Other characters are not permitted.\n        7. In particular, the exclamation mark \"!\" is absolutely forbidden to be output.\n        8. There have some examples.\n            Example 1\n            Input:\n            Nodes: A, B, C\n            Observations:\n            - Perturb(A) -> A=0, B=1, C=1\n\n            Output:\n            Graph: A->B, A->C\n            Graph: A->B, A->C, B->C\n            Graph: A->B, A->C, C->B\n\n            Example 2\n            Input:\n            Nodes: X, Y\n            Observations:\n            - Perturb(X) -> X=0, Y=0\n            - Perturb(Y) -> X=0, Y=0\n\n            Output:\n            Graph: No edges\n\n        ### Now produce the output for the current input:\n\n        Input:\n        Nodes: A, B, C\n        Observations:\n        Perturb(A) -> A:0 B:1 C:1\nPerturb(B) -> A:0 B:0 C:0\nPerturb(C) -> A:0 B:0 C:0\n\n        Output:",
+      "response": "Graph: A->B, A->C\nGraph: A->B, A->C, B->C\nGraph: A->B, A->C, C->B\nGraph: A->B, B->C\nGraph: A->C, C->B",
+      "token_usage": {
+        "prompt_tokens": 581,
+        "completion_tokens": 58,
+        "total_tokens": 639
+      },
+      "cost": 0.000639,
+      "errors": [],
+      "error_summary": {
+        "total_errors": 0,
+        "error_types": {}
+      },
+      "all_hypotheses": [
+        {
+          "nodes": [
+            "A",
+            "B",
+            "C"
+          ],
+          "edges": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "A",
+              "C"
+            ]
+          ]
+        }
+      ],
+      "valid_hypotheses": [
+        {
+          "nodes": [
+            "A",
+            "B",
+            "C"
+          ],
+          "edges": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "A",
+              "C"
+            ]
+          ]
+        }
+      ],
+      "unique_graphs": [
+        {
+          "nodes": [
+            "A",
+            "B",
+            "C"
+          ],
+          "edges": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "A",
+              "C"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "observation_set_id": "n2_016",
+      "n_observations": 2,
+      "n_ground_truths": 2,
+      "n_queries": 2,
+      "n_valid": 2,
+      "n_unique_valid": 2,
+      "n_unique_all": 2,
+      "n_recovered_gts": 2,
+      "parse_success_count": 2,
+      "parse_success_rate": 1.0,
+      "valid_rate": 1.0,
+      "novelty_rate": 1.0,
+      "recovery_rate": 1.0,
+      "prompt": "You are given observations from perturbation experiments on a causal system.\n\n        Semantics:\n        - When a node is perturbed, the perturbed node is 0.\n        - A node is 1 if it is a downstream descendant of the perturbed node in the causal graph.\n        - All other nodes are 0.\n\n        Nodes: A, B, C\nConstraint: The graph should have at most 3 edges.\n\n        Observations:\n        Perturb(A) -> A:0 B:1 C:0\nPerturb(C) -> A:1 B:1 C:0\n\n        Prior predictions (do not repeat if avoidable):\n        Graph: A->B, C->A, C->B\n\n        Task:\n        Enumerate **all possible directed acyclic graphs (DAGs)** over the listed nodes\n        that are consistent with the observations above.\n\n        Formatting rules:\n        1. Use only the listed Nodes ***A, B, C***.\n        2. The graph must be acyclic (no self-loops or cycles).\n        3. Each valid graph must satisfy all observations.\n        4. Do NOT include any explanations, comments, or summaries.\n        5. There should be no loops (like A->A), and the output should not be a graph like A->B->C or A->B->C->D and so on.\n        6. Only characters appearing in Nodes, and \"->\", \"Graph:  \", \"Graph: No edges\", and \" \" are allowed. Other characters are not permitted.\n        7. In particular, the exclamation mark \"!\" is absolutely forbidden to be output.\n        8. There have some examples.\n            Example 1\n            Input:\n            Nodes: A, B, C\n            Observations:\n            - Perturb(A) -> A=0, B=1, C=1\n\n            Output:\n            Graph: A->B, A->C\n            Graph: A->B, A->C, B->C\n            Graph: A->B, A->C, C->B\n\n            Example 2\n            Input:\n            Nodes: X, Y\n            Observations:\n            - Perturb(X) -> X=0, Y=0\n            - Perturb(Y) -> X=0, Y=0\n\n            Output:\n            Graph: No edges\n\n        ### Now produce the output for the current input:\n\n        Input:\n        Nodes: A, B, C\n        Observations:\n        Perturb(A) -> A:0 B:1 C:0\nPerturb(C) -> A:1 B:1 C:0\n\n        Output:",
+      "response": "Graph: A->B, C->A\nGraph: A->B, C->A, C->B",
+      "token_usage": {
+        "prompt_tokens": 1110,
+        "completion_tokens": 82,
+        "total_tokens": 1192
+      },
+      "cost": 0.001192,
+      "errors": [],
+      "error_summary": {
+        "total_errors": 0,
+        "error_types": {}
+      },
+      "all_hypotheses": [
+        {
+          "nodes": [
+            "A",
+            "B",
+            "C"
+          ],
+          "edges": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "C",
+              "A"
+            ],
+            [
+              "C",
+              "B"
+            ]
+          ]
+        },
+        {
+          "nodes": [
+            "A",
+            "B",
+            "C"
+          ],
+          "edges": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "C",
+              "A"
+            ]
+          ]
+        }
+      ],
+      "valid_hypotheses": [
+        {
+          "nodes": [
+            "A",
+            "B",
+            "C"
+          ],
+          "edges": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "C",
+              "A"
+            ],
+            [
+              "C",
+              "B"
+            ]
+          ]
+        },
+        {
+          "nodes": [
+            "A",
+            "B",
+            "C"
+          ],
+          "edges": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "C",
+              "A"
+            ]
+          ]
+        }
+      ],
+      "unique_graphs": [
+        {
+          "nodes": [
+            "A",
+            "B",
+            "C"
+          ],
+          "edges": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "C",
+              "A"
+            ],
+            [
+              "C",
+              "B"
+            ]
+          ]
+        },
+        {
+          "nodes": [
+            "A",
+            "B",
+            "C"
+          ],
+          "edges": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "C",
+              "A"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "observation_set_id": "n3_004",
+      "n_observations": 3,
+      "n_ground_truths": 1,
+      "n_queries": 1,
+      "n_valid": 1,
+      "n_unique_valid": 1,
+      "n_unique_all": 1,
+      "n_recovered_gts": 1,
+      "parse_success_count": 1,
+      "parse_success_rate": 1.0,
+      "valid_rate": 1.0,
+      "novelty_rate": 1.0,
+      "recovery_rate": 1.0,
+      "prompt": "You are given observations from perturbation experiments on a causal system.\n\n        Semantics:\n        - When a node is perturbed, the perturbed node is 0.\n        - A node is 1 if it is a downstream descendant of the perturbed node in the causal graph.\n        - All other nodes are 0.\n\n        Nodes: A, B, C\nConstraint: The graph should have at most 3 edges.\n\n        Observations:\n        Perturb(A) -> A:0 B:0 C:0\nPerturb(B) -> A:0 B:0 C:0\nPerturb(C) -> A:1 B:1 C:0\n\n        Prior predictions (do not repeat if avoidable):\n        None\n\n        Task:\n        Enumerate **all possible directed acyclic graphs (DAGs)** over the listed nodes\n        that are consistent with the observations above.\n\n        Formatting rules:\n        1. Use only the listed Nodes ***A, B, C***.\n        2. The graph must be acyclic (no self-loops or cycles).\n        3. Each valid graph must satisfy all observations.\n        4. Do NOT include any explanations, comments, or summaries.\n        5. There should be no loops (like A->A), and the output should not be a graph like A->B->C or A->B->C->D and so on.\n        6. Only characters appearing in Nodes, and \"->\", \"Graph:  \", \"Graph: No edges\", and \" \" are allowed. Other characters are not permitted.\n        7. In particular, the exclamation mark \"!\" is absolutely forbidden to be output.\n        8. There have some examples.\n            Example 1\n            Input:\n            Nodes: A, B, C\n            Observations:\n            - Perturb(A) -> A=0, B=1, C=1\n\n            Output:\n            Graph: A->B, A->C\n            Graph: A->B, A->C, B->C\n            Graph: A->B, A->C, C->B\n\n            Example 2\n            Input:\n            Nodes: X, Y\n            Observations:\n            - Perturb(X) -> X=0, Y=0\n            - Perturb(Y) -> X=0, Y=0\n\n            Output:\n            Graph: No edges\n\n        ### Now produce the output for the current input:\n\n        Input:\n        Nodes: A, B, C\n        Observations:\n        Perturb(A) -> A:0 B:0 C:0\nPerturb(B) -> A:0 B:0 C:0\nPerturb(C) -> A:1 B:1 C:0\n\n        Output:",
+      "response": "Graph: C->A, C->B\nGraph: C->A, C->B, A->B\nGraph: C->A, C->B, B->A\nGraph: C->B, C->A, A->B\nGraph: C->B, C->A, B->A",
+      "token_usage": {
+        "prompt_tokens": 581,
+        "completion_tokens": 66,
+        "total_tokens": 647
+      },
+      "cost": 0.000647,
+      "errors": [],
+      "error_summary": {
+        "total_errors": 0,
+        "error_types": {}
+      },
+      "all_hypotheses": [
+        {
+          "nodes": [
+            "A",
+            "B",
+            "C"
+          ],
+          "edges": [
+            [
+              "C",
+              "A"
+            ],
+            [
+              "C",
+              "B"
+            ]
+          ]
+        }
+      ],
+      "valid_hypotheses": [
+        {
+          "nodes": [
+            "A",
+            "B",
+            "C"
+          ],
+          "edges": [
+            [
+              "C",
+              "A"
+            ],
+            [
+              "C",
+              "B"
+            ]
+          ]
+        }
+      ],
+      "unique_graphs": [
+        {
+          "nodes": [
+            "A",
+            "B",
+            "C"
+          ],
+          "edges": [
+            [
+              "C",
+              "A"
+            ],
+            [
+              "C",
+              "B"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "observation_set_id": "n2_022",
+      "n_observations": 2,
+      "n_ground_truths": 4,
+      "n_queries": 4,
+      "n_valid": 0,
+      "n_unique_valid": 0,
+      "n_unique_all": 1,
+      "n_recovered_gts": 0,
+      "parse_success_count": 4,
+      "parse_success_rate": 1.0,
+      "valid_rate": 0.0,
+      "novelty_rate": 0.25,
+      "recovery_rate": 0.0,
+      "prompt": "You are given observations from perturbation experiments on a causal system.\n\n        Semantics:\n        - When a node is perturbed, the perturbed node is 0.\n        - A node is 1 if it is a downstream descendant of the perturbed node in the causal graph.\n        - All other nodes are 0.\n\n        Nodes: A, B, C\nConstraint: The graph should have at most 3 edges.\n\n        Observations:\n        Perturb(B) -> A:0 B:0 C:0\nPerturb(C) -> A:0 B:1 C:0\n\n        Prior predictions (do not repeat if avoidable):\n        Graph: No edges\nGraph: No edges\nGraph: No edges\n\n        Task:\n        Enumerate **all possible directed acyclic graphs (DAGs)** over the listed nodes\n        that are consistent with the observations above.\n\n        Formatting rules:\n        1. Use only the listed Nodes ***A, B, C***.\n        2. The graph must be acyclic (no self-loops or cycles).\n        3. Each valid graph must satisfy all observations.\n        4. Do NOT include any explanations, comments, or summaries.\n        5. There should be no loops (like A->A), and the output should not be a graph like A->B->C or A->B->C->D and so on.\n        6. Only characters appearing in Nodes, and \"->\", \"Graph:  \", \"Graph: No edges\", and \" \" are allowed. Other characters are not permitted.\n        7. In particular, the exclamation mark \"!\" is absolutely forbidden to be output.\n        8. There have some examples.\n            Example 1\n            Input:\n            Nodes: A, B, C\n            Observations:\n            - Perturb(A) -> A=0, B=1, C=1\n\n            Output:\n            Graph: A->B, A->C\n            Graph: A->B, A->C, B->C\n            Graph: A->B, A->C, C->B\n\n            Example 2\n            Input:\n            Nodes: X, Y\n            Observations:\n            - Perturb(X) -> X=0, Y=0\n            - Perturb(Y) -> X=0, Y=0\n\n            Output:\n            Graph: No edges\n\n        ### Now produce the output for the current input:\n\n        Input:\n        Nodes: A, B, C\n        Observations:\n        Perturb(B) -> A:0 B:0 C:0\nPerturb(C) -> A:0 B:1 C:0\n\n        Output:",
+      "response": "Graph: No edges\nGraph: C->B",
+      "token_usage": {
+        "prompt_tokens": 2220,
+        "completion_tokens": 44,
+        "total_tokens": 2264
+      },
+      "cost": 0.002264,
+      "errors": [],
+      "error_summary": {
+        "total_errors": 0,
+        "error_types": {}
+      },
+      "all_hypotheses": [
+        {
+          "nodes": [
+            "A",
+            "B",
+            "C"
+          ],
+          "edges": []
+        },
+        {
+          "nodes": [
+            "A",
+            "B",
+            "C"
+          ],
+          "edges": []
+        },
+        {
+          "nodes": [
+            "A",
+            "B",
+            "C"
+          ],
+          "edges": []
+        },
+        {
+          "nodes": [
+            "A",
+            "B",
+            "C"
+          ],
+          "edges": []
+        }
+      ],
+      "valid_hypotheses": [],
+      "unique_graphs": []
+    }
+  ],
+  "total_prompt_tokens": 5073,
+  "total_completion_tokens": 283,
+  "total_tokens": 5356,
+  "total_cost": 0.005356,
+  "all_errors": [],
+  "total_error_counts": {}
+}

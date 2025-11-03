@@ -1,0 +1,21 @@
+llm:
+  type: ollama
+  models:
+    openrouter: "openai/gpt-4o"
+    openai: Null
+    anthropic: Null
+    ollama: "qwen3-coder:480b-cloud"
+    huggingface: "/root/HypoSpace/causal/KD_RL/results_RL/node0304/best_model_Mixed_ep225"
+  api_keys:
+    openrouter: ""
+    openai: ""
+    anthropic: ""
+    ollama: "262093b76e774e48847bd1d10e939f51.00g8J_SSiK9sjZ7g8KWyRxsi"
+    huggingface: ""
+  temperature: 0.7
+
+benchmark:
+  checkpoint: "checkpoints"
+  verbose: true
+  output_pattern: "results/{dataset_name}_{model}.json"
+
